@@ -9,4 +9,4 @@ Git-backed configuration for [distributed-config-system](https://github.com/1Ama
 | `user-service.yml` | User service | 8081 |
 | `order-service.yml` | Order service | 8082 |
 
-Change a value here, push, and services pick it up on restart (or via `/actuator/refresh`) without rebuilding.
+Change a value here, push,, and services pick up the change on restart without a rebuild.
